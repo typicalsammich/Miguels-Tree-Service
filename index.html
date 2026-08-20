@@ -209,12 +209,14 @@
 
     @media (max-width:980px) {
       .nav-inner { grid-template-columns:auto 1fr auto; }
-      .brand-name { display:none; }
+      .brand-name { display:block; font-size:.92rem; line-height:1.05; }
+      .brand-name small { display:none; }
       .nav-links { position:fixed; top:82px; left:16px; right:16px; background:#081b12; border:1px solid rgba(255,255,255,.1); border-radius:18px; padding:14px; flex-direction:column; gap:0; display:none; box-shadow:var(--shadow); }
       .nav-links.open { display:flex; }
       .nav-links a { padding:14px 12px; }
       .nav-links a::after { display:none; }
-      .nav-actions .call-btn, .nav-actions .lang { display:none; }
+      .nav-actions .call-btn { display:none; }
+      .nav-actions .lang { display:inline-flex; align-items:center; justify-content:center; min-width:42px; height:44px; padding:0 10px; }
       .menu-btn { display:grid; place-items:center; }
       .hero-grid { grid-template-columns:1fr; padding-top:70px; }
       .hero-card { justify-self:start; }
@@ -290,7 +292,12 @@
       .wrap { width:min(100% - 24px,1180px); }
       .nav { backdrop-filter:blur(18px); }
       .nav-inner { min-height:68px; }
-      .brand-mark { width:68px; height:48px; }
+      .brand-mark { width:58px; height:44px; flex:0 0 auto; }
+      .brand { gap:8px; min-width:0; }
+      .brand-name { display:block; font-size:.82rem; line-height:1.05; white-space:nowrap; }
+      .brand-name small { display:none; }
+      .nav-actions { gap:7px; }
+      .nav-actions .lang { display:inline-flex; min-width:40px; width:40px; height:42px; padding:0; border-radius:11px; font-size:.78rem; }
       .nav-links { top:68px; left:10px; right:10px; max-height:calc(100dvh - 90px); overflow:auto; }
       .nav-links a { min-height:48px; display:flex; align-items:center; font-size:1rem; }
       .menu-btn { width:46px; height:46px; font-size:1.2rem; }
@@ -340,6 +347,16 @@
       .score { gap:10px; }
       .cities { font-size:.92rem; }
     }
+    @media (max-width:390px) {
+      .wrap { width:min(100% - 18px,1180px); }
+      .nav-inner { gap:7px; }
+      .brand-mark { width:52px; height:40px; }
+      .brand-name { font-size:.74rem; letter-spacing:-.01em; }
+      .nav-actions { gap:5px; }
+      .nav-actions .lang { width:36px; min-width:36px; height:40px; font-size:.72rem; }
+      .menu-btn { width:42px; height:42px; }
+    }
+
   </style>
 </head>
 <body>
